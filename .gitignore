@@ -1,0 +1,4 @@
+*.pyc
+__pycache__/
+postgres/data/
+.env
