@@ -3,3 +3,5 @@ __pycache__/
 postgres/data/
 .env
 .venv
+.idea
+.idea/

@@ -15,7 +15,7 @@ services:
     image: odoo:16.0
     container_name: itg_odoo
     depends_on:
-      - db
+      - itg_db
     ports:
       - "8069:8069"
     environment:
